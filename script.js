@@ -105,3 +105,24 @@ document.querySelectorAll('.slider').forEach(sl => {
   window.addEventListener('load', update);
   update();
 });
+
+
+    const burgerBtn = document.getElementById('burger-btn');
+    const siteNav = document.getElementById('site-nav');
+
+    if (burgerBtn && siteNav) {
+      burgerBtn.addEventListener('click', () => {
+        const isOpen = siteNav.classList.toggle('open');
+        burgerBtn.classList.toggle('open', isOpen);
+        burgerBtn.setAttribute('aria-expanded', isOpen);
+      });
+
+      siteNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          siteNav.classList.remove('open');
+          burgerBtn.classList.remove('open');
+          burgerBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+ 

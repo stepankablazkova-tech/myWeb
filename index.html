@@ -130,24 +130,18 @@
 </head>
 
 <body>
-
-  <!--
-  ============================================================
-  JAK DOPLNIT OBRÁZKY A VIDEA
-  ------------------------------------------------------------
-  Vytvoř vedle tohoto souboru složky:   img/   a   video/
-  Pak do nich nahraj soubory se stejnými názvy, jaké jsou v kódu
-  (např. img/profil.jpg, video/eshop-1.mp4, img/foto-1.jpg ...).
-  Dokud soubor neexistuje, zobrazí se šedý zástupný rámeček
-  s názvem souboru, který tam patří.
-  Chceš jiný název? Změň ho v atributu src="..." i data-label="...".
-  ============================================================
--->
-
-  <!-- ========== HLAVIČKA ========== -->
+<!-- ========== HLAVIČKA ========== -->
+<!-- ========== HLAVIČKA ========== -->
   <header class="site-header">
     <a href="#top" class="logo">Š<span>B</span></a>
-    <nav>
+
+    <button class="burger" id="burger-btn" aria-label="Otevřít menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="site-nav">
       <a href="#o-mne">O mně</a>
       <a href="#vzdelani">Vzdělání</a>
       <a href="#zkusenosti">Zkušenosti</a>
@@ -174,6 +168,12 @@
         <div class="hero-cta fade-in" style="--d:.9s">
           <a href="#projekty" class="btn">Moje projekty</a>
           <a href="#o-mne" class="btn ghost">Více o mně</a>
+          <a href="https://www.linkedin.com/in/%C5%A1t%C4%9Bp%C3%A1nka-bla%C5%BEkov%C3%A1-3b9733262" target="_blank" rel="noopener" class="btn ghost btn-linkedin" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
         </div>
       </div>
 
@@ -218,6 +218,10 @@
       </div>
     </section>
 
+         
+           
+         
+        </div>
     <!-- ========== VZDĚLÁNÍ ========== -->
     <section class="block" id="vzdelani">
       <div class="block-head reveal">
@@ -450,6 +454,121 @@
         <br>
         <p class="muted">E-shopy, střih videí, fotografie a marketingové materiály.</p>
       </div>
+      <!-- ---- PR & INOVAČNÍ PROJEKTY (DERM SCRIPT) ---- -->
+      <div class="proj-block" id="derm-script">
+        <div class="proj-title reveal">
+          <span class="spiral mini"></span>
+          <h3>PR & Inovační projekty</h3>
+          <p>
+            Projektové cvičení na Škoda Auto Vysoké škole (téma L'Oréal x Dermatologie) – návrh konceptu
+            aplikace <strong>Derm Script</strong> včetně kompletní mediální komunikace a tiskové zprávy.
+          </p>
+        </div>
+
+        <article class="card pr-split reveal">
+          <!-- LEVÁ POLOVINA (50 %): Slider s videem a fotkami -->
+          <div class="pr-media-col">
+            <div class="slider r169" data-label="video/Derm_Script_ad_v4_no_transition_sounds.mp4, img/derm-script-1.jpg...">
+              <div class="slides">
+                <video src="./video/Derm Script Ad V4 No Transition Sounds.mp4" poster="./img/derm_script_sample_image.jpg" autoplay muted loop
+                  playsinline preload="metadata" onerror="this.remove()"></video>
+                <img src="./img/derm_script_sample_image.jpg"
+                  alt="Vizualizace 14denní kúry Derm Script v ampulkách – Foto: archiv týmu Derm Script (vytvořeno pomocí AI)"
+                  loading="lazy" onerror="this.remove()">
+                <img src="./img/derm-script-dermatolozka.jpg"
+                  alt="Ukázka přípravy individuální kúry na základě e-receptu – Foto: archiv týmu Derm Script (vytvořeno pomocí AI)"
+                  loading="lazy" onerror="this.remove()">
+              </div>
+              <button class="sl-btn prev" aria-label="Předchozí">‹</button>
+              <button class="sl-btn next" aria-label="Další">›</button>
+              <span class="sl-count"></span>
+            </div>
+            <p class="media-caption">Video z prezentace projektu & vizualizace (Foto/video: archiv týmu Derm Script, AI)</p>
+          </div>
+
+          <!-- PRAVÁ POLOVINA (50 %): Popis a rozbalovací tisková zpráva -->
+          <div class="pr-text-col">
+            <h4>Derm Script – Dermatologický e-recept na míru</h4>
+            <p>
+              Funkční prototyp aplikace propojuje analýzu skutečného složení kosmetiky (INCI) s odborným
+              dohledem dermatologa. Na základě 12 otázek vyhodnotí typ pleti, ověří kompatibilitu látek
+              a vygeneruje QR e-recept pro přípravu ampulek na míru.
+            </p>
+
+            <div class="chips small">
+              <span>Tisková zpráva</span>
+              <span>PR komunikace</span>
+              <span>Produktový design</span>
+              <span>ŠAVŠ 2026</span>
+            </div>
+
+            <details class="pr-box">
+              <summary class="pr-toggle">Zobrazit celou tiskovou zprávu ▾</summary>
+
+              <div class="pr-content">
+                <p class="pr-meta">Mladá Boleslav, 10. prosince 2026</p>
+                <h5>Studentky Škoda Auto Vysoké školy navrhly aplikaci pro výběr kosmetiky na míru</h5>
+
+                <p class="pr-perex">
+                  <strong>Čtyřčlenný tým studentek ze Škoda Auto Vysoké školy vytvořil v rámci zimního semestru 2026
+                    funkční prototyp aplikace Derm Script. Nástroj propojuje analýzu skutečného složení kosmetických
+                    produktů s odborným dohledem dermatologa a má spotřebitelům usnadnit bezpečný výběr pleťové
+                    péče.</strong>
+                </p>
+
+                <p>
+                  Projekt vznikl jako řešení problému, s nímž se potýká řada zákazníků při nákupu dermokosmetiky –
+                  nepřehledné marketingové sliby na obalech a riziko podráždění pleti při nevhodné kombinaci účinných
+                  látek. Aplikace Derm Script proto nehodnotí produkty podle obchodních názvů, ale podle jejich reálného
+                  chemického složení (tzv. INCI, tedy mezinárodního názvosloví kosmetických přísad) a automaticky
+                  ověřuje vzájemnou snášenlivost jednotlivých přípravků.
+                </p>
+
+                <p>
+                  Celý proces z pohledu uživatele funguje ve třech krocích. Nejprve zájemce během tří minut odpoví na 12
+                  odborných otázek zaměřených na stav a potřeby pleti. Systém následně vyhodnotí typ pleti, určí příčiny
+                  případných obtíží a sestaví individuální ranní i večerní péči. V posledním kroku si uživatel zvolí
+                  14denní nebo 30denní kúru, na jejímž základě aplikace vygeneruje elektronický recept s QR kódem. Ten
+                  putuje přímo k dermatologovi, který připraví přesně nadávkované ampulky na míru.
+                </p>
+
+                <blockquote>
+                  „Lidé dnes často investují do drahé kosmetiky naslepo, což vede k vyhozeným penězům i kožním reakcím.
+                  Chtěly jsme vytvořit nástroj, který spojí objektivní data o složení produktů s jistotou lékařského
+                  dohledu a zjednoduší cestu ke zdravé pleti,“ uvádí Štěpánka Blažková, spoluautorka projektu ze Škoda
+                  Auto Vysoké školy.
+                </blockquote>
+
+                <p>
+                  Kromě přínosu pro koncové uživatele nabízí řešení také další rozvojový potenciál v oblasti lékárenské
+                  péče a maloobchodu, například formou samoobslužných konzultačních obrazovek přímo v prodejnách.
+                </p>
+
+                <hr>
+
+                <p>
+                  <strong>O projektu Derm Script:</strong> Derm Script je studentský inovační projekt zaměřený na
+                  propojení dermatologie a digitální diagnostiky pleti, který v roce 2026 vytvořily studentky Škoda Auto
+                  Vysoké školy Štěpánka Blažková, Adéla, Oliwia a Tereza v rámci projektového cvičení na téma L'Oréal x
+                  Dermatologie.
+                </p>
+
+                <p>
+                  <strong>Kontakt pro média:</strong> Štěpánka Blažková ·
+                  <a href="mailto:stepanka.blazkova@post.cz">stepanka.blazkova@post.cz</a> ·
+                  <a href="tel:+420605506349">+420 605 506 349</a> ·
+                  <a href="https://stepanka-blazkova.netlify.app/">stepanka-blazkova.netlify.app</a>
+                </p>
+
+                <p class="pr-source">
+                  <strong>Zdroj doprovodných vizualizací:</strong> archiv týmu Derm Script (vytvořeno pomocí umělé
+                  inteligence).
+                </p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
       <!-- ---- FOTOGRAFIE ---- -->
       <div class="proj-block">
         <div class="proj-title reveal">
@@ -601,7 +720,7 @@
 
           <article class="card reveal" style="--d:.2s">
             <div class="media r169" data-label="video/video-3.mp4">
-              <video src="./video/Prague.mp4" poster="img/video-3-poster.jpg" data-autoplay controls muted loop
+              <video muted src="./video/Prague.mp4" poster="img/video-3-poster.jpg" data-autoplay controls muted loop
                 playsinline preload="metadata" onerror="this.remove()"></video>
             </div>
             <h4>Pražské léto</h4>
@@ -663,7 +782,13 @@
 
   <footer class="site-footer">
     <span>© <span id="year"></span> Štěpánka Blažková</span>
-    <a href="#top">Nahoru ↑</a>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/%C5%A1t%C4%9Bp%C3%A1nka-bla%C5%BEkov%C3%A1-3b9733262" target="_blank" rel="noopener" class="footer-li" aria-label="LinkedIn profil">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="#top">Nahoru ↑</a>
+    </div>
   </footer>
 
   <!-- Lightbox pro fotky a plakáty -->
